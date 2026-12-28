@@ -20,6 +20,7 @@ indices = np.linspace(0, 1, num_points)
 theta = 2 * np.pi * num_turns * indices
 radius = indices
 
+# Calculate the spiral coordinates.
 x = radius * np.cos(theta)
 y = radius * np.sin(theta)
 
